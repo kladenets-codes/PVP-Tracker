@@ -158,7 +158,7 @@ local function CreateMainFrame()
     scanBtn:SetPoint("BOTTOMLEFT", 10, 10)
     scanBtn:SetPoint("BOTTOMRIGHT", -10, 10)
     scanBtn:SetAttribute("type", "macro")
-    scanBtn:SetAttribute("macrotext", "/say No players")
+    scanBtn:SetAttribute("macrotext", "")
     
     local scanBg = scanBtn:CreateTexture(nil, "BACKGROUND")
     scanBg:SetAllPoints()
@@ -775,7 +775,7 @@ SlashCmdList["PVPTRACKER"] = SlashHandler
 -- Keybind için ayrı secure button (taint olmaz)
 local keybindBtn = CreateFrame("Button", "PVPTrackerKeybindBtn", UIParent, "SecureActionButtonTemplate")
 keybindBtn:SetAttribute("type", "macro")
-keybindBtn:SetAttribute("macrotext", "/say No target")
+keybindBtn:SetAttribute("macrotext", "")
 keybindBtn:RegisterForClicks("AnyUp")
 keybindBtn:Hide()
 
