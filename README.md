@@ -89,26 +89,6 @@ Players are sorted in this order (top to bottom):
 
 Within each group: Recently seen players appear higher.
 
-## Screenshots
-
-```
-┌─────────────────────────────────┐
-│        PVP Tracker              │
-│     Total: 12 | Detected: 8     │
-├─────────────────────────────────┤
-│ ✓[H]🛡️ PinnedPlayer [60] 5s ⚔️  │
-│  [A]⚔️ DangerGuy [58] 2s 💀💀🔮 │
-│  [H]🛡️ SafePlayer [55] 10s 🗡️   │
-│  [?]   Unknown [?] 30s          │
-├─────────────────────────────────┤
-│          [ Scan All ]           │
-└─────────────────────────────────┘
-```
-
-## Requirements
-
-- World of Warcraft 3.3.5a (WotLK)
-- Works with Ascension WoW and similar private servers
 
 ## License
 
