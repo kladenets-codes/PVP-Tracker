@@ -1,0 +1,10 @@
+<Bindings>
+    <Binding name="CLICK PVPTrackerKeybindBtn:LeftButton" header="PVPTRACKER">
+    </Binding>
+    <Binding name="PVPTRACKER_TOGGLE" header="PVPTRACKER">
+        PVPTracker_Toggle()
+    </Binding>
+    <Binding name="PVPTRACKER_SETTINGS" header="PVPTRACKER">
+        PVPTracker_Settings()
+    </Binding>
+</Bindings>

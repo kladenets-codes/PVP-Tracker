@@ -1,0 +1,9 @@
+## Interface: 30300
+## Title: |cff00ffffPVP Tracker|r
+## Notes: Track nearby players, detect PVP/PVE mode spells, show faction and class
+## Author: Klad
+## Version: 1.1
+## SavedVariables: PVPTrackerDB
+
+Bindings.xml
+PVPTracker.lua
